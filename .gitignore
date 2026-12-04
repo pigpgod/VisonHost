@@ -1,0 +1,55 @@
+# ============================================================
+# VisionHost .gitignore
+# 只提交源码与文档，排除所有编译产物与本地配置
+# ============================================================
+
+# ---- 构建输出目录 ----
+build/
+build-*/
+build*/
+
+# ---- qmake / 编译产物 ----
+Makefile
+Makefile.*
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.idb
+.qmake.stash
+object_script.*
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# ---- QtCreator 本地配置（含绝对路径，不应提交）----
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# ---- 运行时生成 ----
+config.ini
+*.log
+
+# ---- 第三方大文件（README 里说明获取方式）----
+*.zip
+*.7z
+*.rar
+opencv-*.exe
+3rdparty/opencv-*/
+
+# ---- IDE / 系统垃圾 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+*.tmp

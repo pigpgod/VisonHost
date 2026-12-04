@@ -1,0 +1,228 @@
+/* ============================================================
+   VisionHost 全局样式表 - 蓝白工业风
+   主色 #1976d2，辅助浅蓝 #e3f2fd，文字深蓝灰 #1a3a5c
+   菜单栏兼任无边框窗口的自绘标题栏
+   ============================================================ */
+
+/* 主窗口背景 */
+QMainWindow {
+    background-color: #f4f7fb;
+}
+
+/* 第一行：独立标题栏（深蓝底白字） */
+QWidget#titleBar {
+    background-color: #0d47a1;
+    border-bottom: 1px solid #1565c0;
+}
+QLabel#appTitle {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    background: transparent;
+}
+
+/* 第二行：菜单栏（主蓝底白字） */
+QMenuBar#mainMenuBar {
+    background-color: #1976d2;
+    color: #ffffff;
+    border: none;
+    padding: 0;
+}
+QMenuBar::item {
+    background-color: transparent;
+    color: #ffffff;
+    padding: 7px 14px;
+}
+QMenuBar::item:selected {
+    background-color: #1565c0;
+}
+QMenuBar::item:pressed {
+    background-color: #0d47a1;
+}
+
+/* 下拉菜单（白底深蓝字） */
+QMenu {
+    background-color: #ffffff;
+    color: #1a3a5c;
+    border: 1px solid #c5d5e8;
+}
+QMenu::item {
+    padding: 6px 26px;
+}
+QMenu::item:selected {
+    background-color: #bbdefb;
+    color: #0d47a1;
+}
+QMenu::separator {
+    height: 1px;
+    background-color: #dce6f2;
+    margin: 4px 8px;
+}
+
+/* 窗口控制按钮（最小化/最大化/关闭） */
+QPushButton#windowControlBtn {
+    background-color: transparent;
+    color: #ffffff;
+    border: none;
+    border-radius: 0;
+    font-size: 14px;
+    min-width: 42px;
+    max-width: 42px;
+    min-height: 30px;
+}
+QPushButton#windowControlBtn:hover {
+    background-color: #1565c0;
+}
+QPushButton#windowCloseBtn {
+    background-color: transparent;
+    color: #ffffff;
+    border: none;
+    border-radius: 0;
+    font-size: 14px;
+    min-width: 42px;
+    max-width: 42px;
+    min-height: 30px;
+}
+QPushButton#windowCloseBtn:hover {
+    background-color: #e53935;
+}
+
+/* 工具栏 */
+QToolBar {
+    background-color: #ffffff;
+    border: none;
+    border-bottom: 1px solid #dce6f2;
+    spacing: 3px;
+    padding: 4px;
+}
+QToolButton {
+    background-color: transparent;
+    color: #1a3a5c;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 5px;
+}
+QToolButton:hover {
+    background-color: #e3f2fd;
+    border-color: #90caf9;
+}
+QToolButton:pressed {
+    background-color: #bbdefb;
+}
+QToolButton:checked {
+    background-color: #e3f2fd;
+    border-color: #1976d2;
+}
+
+/* 停靠面板 */
+QDockWidget {
+    background-color: #ffffff;
+    color: #1a3a5c;
+    border: 1px solid #dce6f2;
+}
+QDockWidget::title {
+    background-color: #e3f2fd;
+    color: #1565c0;
+    padding: 6px 10px;
+    border-bottom: 1px solid #bbdefb;
+    text-align: left;
+}
+
+/* 按钮 */
+QPushButton {
+    background-color: #1976d2;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 14px;
+}
+QPushButton:hover {
+    background-color: #1565c0;
+}
+QPushButton:pressed {
+    background-color: #0d47a1;
+}
+QPushButton:disabled {
+    background-color: #c5d5e8;
+    color: #78909c;
+}
+
+/* 列表 / 日志 / 文本框 */
+QListWidget, QPlainTextEdit, QTreeWidget, QTableWidget {
+    background-color: #ffffff;
+    color: #1a3a5c;
+    border: 1px solid #dce6f2;
+    border-radius: 4px;
+}
+QListWidget::item:selected {
+    background-color: #bbdefb;
+    color: #0d47a1;
+}
+
+/* 滑块（算法参数调参） */
+QSlider::groove:horizontal {
+    border: 1px solid #c5d5e8;
+    height: 4px;
+    background: #e3f2fd;
+    border-radius: 2px;
+}
+QSlider::handle:horizontal {
+    background: #1976d2;
+    border: 1px solid #1565c0;
+    width: 12px;
+    margin: -5px 0;
+    border-radius: 6px;
+}
+
+/* 标签 */
+QLabel {
+    color: #1a3a5c;
+}
+
+/* 分组框 */
+QGroupBox {
+    color: #1565c0;
+    border: 1px solid #c5d5e8;
+    border-radius: 4px;
+    margin-top: 12px;
+    padding-top: 8px;
+    background-color: #ffffff;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 6px;
+    color: #1976d2;
+}
+
+/* 状态栏 */
+QStatusBar {
+    background-color: #e3f2fd;
+    color: #1a3a5c;
+    border-top: 1px solid #bbdefb;
+}
+QStatusBar::item {
+    border: none;
+}
+
+/* 标签页（阶段 2 的 Qt 机制实验室用） */
+QTabWidget::pane {
+    border: 1px solid #c5d5e8;
+    background-color: #ffffff;
+    border-radius: 4px;
+}
+QTabBar::tab {
+    background-color: #e3f2fd;
+    color: #1a3a5c;
+    border: 1px solid #c5d5e8;
+    padding: 7px 16px;
+    border-radius: 4px 4px 0 0;
+}
+QTabBar::tab:selected {
+    background-color: #ffffff;
+    color: #1976d2;
+    border-bottom-color: #ffffff;
+}
+QTabBar::tab:hover {
+    background-color: #bbdefb;
+}
